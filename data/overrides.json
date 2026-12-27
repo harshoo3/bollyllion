@@ -1,0 +1,16 @@
+{
+  "aliases": [
+    {
+      "kind": "person",
+      "name": "Shah Rukh Khan",
+      "aliases": ["SRK", "Shah Rukh", "Shahrukh Khan"]
+    },
+    {
+      "kind": "film",
+      "name": "Dilwale Dulhania Le Jayenge",
+      "aliases": ["DDLJ"]
+    }
+  ],
+  "drop": [],
+  "tierBumps": []
+}

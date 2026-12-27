@@ -1,0 +1,10 @@
+{
+  "name": "bollyllion",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "import-tmdb": "node scripts/import-tmdb.mjs",
+    "build-schedule": "node scripts/build-schedule.mjs",
+    "test": "node --test scripts/catalog.test.mjs"
+  }
+}
